@@ -1,0 +1,17 @@
+bitacora taller 2  09/09/2025
+2.2.2
+pwd: mustra la ruta de directorio
+ls: muestra las carpetas
+mkdir: cre adirectorio
+cd: ingresar
+touch.txt crea archivo de texto
+ls -1 : lista los archivos
+cp: copiar
+mv renombrar
+rm: eliminar
+cd .. :regresar
+rm -r: eliminar directorio con todo el contenido
+3) preguntas de reflexion
+propositos de los comandos: el proposito es sustuir el uso del mouse y tener acceso como tambien modificar y rear directorios y archivos
+ventajas de usar la terminal: Es mucho mas rapido ya que se tiene mayor acceso o vista amplia a todo el contenido con un control detallado del sistema desde los comandos  
+
